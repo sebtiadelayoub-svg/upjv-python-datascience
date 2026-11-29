@@ -16,6 +16,8 @@ Python & Data Science réalisés sur Google Colab.
 | TD5 | Matplotlib, dictionnaires et Pandas| :white_check_mark: |
 | TD6 | Logique, flux de contrôle, filtrage et boucles| :white_check_mark: |
 | TD7 | Étude de cas statistiques + Mini-projet 1| :white_check_mark: |
+| [TD8](td08_enonce.ipynb) | Pandas : agrégation et transformation| :white_check_mark: |
+
 
 
 ## Crédits
